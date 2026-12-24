@@ -1,0 +1,20 @@
+i# Environment secrets
+.env
+**/.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+backend/venv/
+.env/
+
+# Node
+node_modules/
+**/node_modules/
+dist/
+
+# Django
+db.sqlite3
+staticfiles/
+media/
