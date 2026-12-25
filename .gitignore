@@ -18,3 +18,20 @@ dist/
 db.sqlite3
 staticfiles/
 media/
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+
+# Environment secrets
+.env
+.env.*
+
+# Django generated files
+staticfiles/
+media/
+
+# IDE
+.vscode/
+.idea/
